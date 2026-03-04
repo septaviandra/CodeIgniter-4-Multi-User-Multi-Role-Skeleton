@@ -1,0 +1,25 @@
+/vendor/
+/node_modules/
+/public/assets/vendor/
+/composer.lock
+/.idea/
+.vscode/
+.DS_Store
+# Logs
+/logs/
+*.log
+
+# Composer
+/.phpunit.result.cache
+
+# PHPUnit
+phpunit.xml
+
+# Environment
+.env
+
+# SQL
+*.sql
+
+# OS files
+Thumbs.db
